@@ -1,0 +1,8 @@
+{
+  "name": "Remix: OneScreen TV",
+  "description": "A modern Cable \u0026 Dish TV scheduler and recording app to view channel guides and record favorite programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
